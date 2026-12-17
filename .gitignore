@@ -1,0 +1,20 @@
+# MOK signing keys and signed modules are machine-specific; generate your own.
+mok/
+dist/
+
+# Kernel module build artifacts
+*.ko
+*.o
+*.mod
+*.mod.c
+.*.cmd
+.module-common.o
+modules.order
+Module.symvers
+
+# Test logs and raw EC dumps from this machine
+logs/
+
+# Python cache
+__pycache__/
+*.pyc
